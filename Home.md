@@ -3,7 +3,7 @@
 Following methods available via API:
 
 ## Chargify Subscription
-This method will subscribe a KW's User to Chargify and also add Payment Profile's detail into Chargify . User should have to enter personal details as well as Credit Card's detail.
+This method will subscribe a KW User to Chargify and will also create Payment Profile into Chargify. User should have to enter personal details (First name, Last name, email etc.)as well as Credit Card's detail.
 
 ```
 url        : http://<domain:port>/api/v1/subscriptions
