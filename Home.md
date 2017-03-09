@@ -26,3 +26,19 @@ response   :
       
     - 202 Accepteed - client request require additional time to be completed, retry in 1 or 2 minutes.
 ```
+
+## Cancel Chargify Subscription
+
+```
+url        : http://<domain:port>/api/v1/subscriptions/{id}
+method     : DELETE
+parameters :
+    - user_first_name                 : required
+
+header     :
+    - apiKey      : required
+response   :
+    - 200 OK
+      
+    - 202 Accepteed - client request require additional time to be completed, retry in 1 or 2 minutes.
+```
