@@ -2,9 +2,8 @@
 
 Following methods available via API:
 
-## Email lookup
-
-Lookup using provided email email
+## Chargify Subscription
+This method will subscribe a KW's User to Chargify and also add Payment Profile's detail into Chargify . User should have to enter personal details as well as Credit Card's detail.
 
 ```
 url        : http://<domain:port>/api/v1/subscriptions
