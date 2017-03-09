@@ -1,4 +1,4 @@
-# KW-API People service usage
+# KW-Chargify-API
 
 Following methods available via API:
 
@@ -7,10 +7,19 @@ Following methods available via API:
 Lookup using provided email email
 
 ```
-url        : http://<domain:port>/v1/people/social/lookupEmail
-method     : GET
+url        : http://<domain:port>/api/v1/subscriptions
+method     : POST
 parameters :
-    - email       : required
+    - user_first_name                 : required
+    - user_last_name                  : required
+    - user_email                      : required
+    - payment_profile_first_name      : required
+    - payment_profile_last_name       : required
+    - card_number                     : required
+    - card_expiration_month           : required
+    - card_expiration_year            : required
+    - payment_profile_cvv             : required
+    - kw_uid                          : required
 header     :
     - apiKey      : required
 response   :
