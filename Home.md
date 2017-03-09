@@ -39,3 +39,27 @@ response   :
       
     - 202 Accepteed - client request require additional time to be completed, retry in 1 or 2 minutes.
 ```
+
+## Charge From Customer
+
+```
+url        : http://<domain:port>/api/v1/subscriptions
+method     : POST
+parameters :
+    - kw_id           : required
+    - max_budget      : required
+    - remarks         : required
+    - payment_profile_first_name      : required
+    - payment_profile_last_name       : required
+    - card_number                     : required
+    - card_expiration_month           : required
+    - card_expiration_year            : required
+    - payment_profile_cvv             : required
+    - kw_uid                          : required
+header     :
+    - apiKey      : required
+response   :
+    - 200 OK
+      
+    - 202 Accepteed - client request require additional time to be completed, retry in 1 or 2 minutes.
+```
