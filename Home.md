@@ -30,11 +30,8 @@ response   :
 ## Cancel Chargify Subscription
 
 ```
-url        : http://<domain:port>/api/v1/subscriptions/{id}
+url        : http://<domain:port>/api/v1/subscriptions/{subscription_id}
 method     : DELETE
-parameters :
-    - user_first_name                 : required
-
 header     :
     - apiKey      : required
 response   :
